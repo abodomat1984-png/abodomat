@@ -12,7 +12,7 @@ input,select,button,textarea{padding:9px;margin:4px 0;width:100%;box-sizing:bord
 button{background:#0e7a9e;color:#fff;border:none;cursor:pointer}
 button.red{background:#b00020}button.blue{background:#1565c0}button.orange{background:#ef6c00}button.green{background:#2e7d32}button.purple{background:#6a1b9a}button.dark{background:#333}
 table{width:100%;border-collapse:collapse;background:#fff;min-width:1200px}td,th{border:1px solid #999;padding:6px;text-align:center;white-space:nowrap}
-.scroll{overflow-x:auto;border:1px solid #999}.tabs{display:flex;gap:6px;flex-wrap:wrap}.tabs button{width:auto;padding:8px 14px}
+.scroll{overflow-x:auto;border:1px solid #999}.tabs{display:flex;gap:6px;flex-wrap:wrap}.tabs button{flex:1 1 30%;padding:10px 4px;font-size:13px;white-space:nowrap;text-align:center}.tabs button[onclick*="store"]{background:#ff9800;color:#fff;font-weight:bold}
 .hidden{display:none}label{font-weight:bold;display:block;margin-top:8px}
 .phoneRow{display:flex;gap:6px}.phoneRow .fixedCode{background:#e6f3f8;font-weight:bold;text-align:center;width:30%;border:1px solid #0e7a9e;border-radius:6px;padding:9px}.phoneRow input{width:70%}
 .dateRow{display:flex;gap:6px}.dateRow select{flex:1}.hint{font-size:13px;color:#555}
@@ -128,7 +128,7 @@ table{width:100%;border-collapse:collapse;background:#fff;min-width:1200px}td,th
 <div class="smallScroll" id="boardList"></div></div>
 <div id="tab-store" class="card hidden"><h2>مخزن التشغيل</h2> <h3>إضافة صنف تشغيل (مادة / معدة)</h3>
 <label>اسم الصنف</label><input autocomplete="off" id="stName" placeholder="مثال: صابون سائل">
-<label>الوحدة</label><select id="stUnit"><option>لتر</option><option>قطعة</option><option>كرتونة</option><option>كيس</option><option>جالون</option><option>عبوة</option><option>كيلو</option><option>رطل</option><option>جرام</option><option>علبة</option><option>متر</option></select> <label>النوع</label><select id="stType2"><option>مواد</option><option>معدات</option></select>
+<label>الوحدة</label><select id="stUnit"><option>لتر</option><option>قطعة</option><option>كرتونة</option><option>كيس</option><option>جالون</option><option>كيلو</option><option>رطل</option><option>جرام</option><option>علبة</option><option>متر</option></select> <label>النوع</label><select id="stType2"><option>مواد</option><option>معدات</option></select>
 <button class="green" onclick="addStoreMat()">إضافة صنف</button>
 <h3>حركة مخزون يدوية (شراء / صرف)</h3> <label>المادة</label><select id="stMat"></select>
 <label>الحركة</label><select id="stType" onchange="toggleStoreSite()"><option value="in">شراء (دخول للمخزون)</option><option value="out">صرف (استهلاك)</option></select>
